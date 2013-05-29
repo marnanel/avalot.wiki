@@ -4,4 +4,4 @@ Introduction here.
 
 * [[Concepts]]
 * [[Formats]]
-* [[Source files]] including [[the core]] (AVALOT9)
+* [[Source files]]
