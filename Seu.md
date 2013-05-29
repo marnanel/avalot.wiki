@@ -1,4 +1,4 @@
-**SEU** is the **s**hoot '**e**m **u**p, a small Space Invaders-like sub-game included in [[Avvy]] games.
+**SEU** is the **s**hoot ' **e**m **u**p, a small Space Invaders-like sub-game included in [[Avvy]] games.
 
 It is probably reasonable not to port the SEU when you port an Avvy game.
 
