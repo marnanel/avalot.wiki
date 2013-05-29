@@ -1,0 +1,1 @@
+**Trippancy** was the internal codename for the sprite animation subsystem. The name was used in both [[Avvy]] games, though the code was very different. Trippancy version 5, [TRIP5.PAS](https://github.com/tthurman/avalot/blob/master/avalot/trip5.pas) was the version used in Avalot.
