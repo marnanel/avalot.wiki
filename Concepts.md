@@ -11,8 +11,8 @@ As with everything else to do with [[Avvy]], there are several in-jokes and odd 
 * [[Edna]]
 * Enid - see [[Edna]]
 * Minstrel: *Project Minstrel* is another name for [[Avalot]] the program.
-* Scrolls - see [[Scrolldriver]]
-* [[Scrolldriver]]
+* Scrolls - see [[Scrolldrivers]]
+* [[Scrolldrivers]]
 * [[SEU]]
 * [[Sez]]
 * [[Skellern]]
