@@ -2,6 +2,6 @@
 
 Introduction here.
 
-* [Concepts]
-* [Formats]
-* [Source files] including [the core] (AVALOT9)
+* [Concepts][Concepts]
+* [Formats][Formats]
+* [Source files][Source files] including [the core][The core] (AVALOT9)
