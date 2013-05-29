@@ -7,8 +7,8 @@
 The solution was **AVX**. All the cut scenes, and the main game itself, were compiled to EXE files and then renamed to have an .avx extension. The main game itself is AVALOT9.AVX, not AVALOT.EXE. The "AVALOT.EXE" which is first invoked when you play the game is in fact compiled from [bootstrp.pas](https://github.com/tthurman/avalot/blob/master/avalot/bootstrp.pas).
 
 When it's run, this compiled version of Bootstrp does the following:
-* It allocates a block of memory (which is sometimes known as *Sundry*). DOS user interrupt 0x1C is then hooked and pointed at Sundry. (Sundry is also used for [[B Flight]], but Bootstrp is only used for this in production.)
-* It invokes AVALOT9.AVX to play the main game.
+* It allocates a block of memory (which is sometimes known as *Sundry*). DOS user interrupt 0x1C is then hooked and pointed at Sundry. (Sundry is also used for [[B Flight]], but Bootstrp is only used for this in production.) Now that the interrupt is pointed at Sundry, it can also be read and written by the programs Bootstrp invokes.
+* Bootstrp then invokes AVALOT9.AVX to play the main game.
 * When AVALOT9.AVX exits, it checks the errorlevel (the exit code). If this is not 77, we assume it exited due to an error, so we also exit. If it *is* 77, we carry on.
 * We check the *operation* byte inside Sundry, which was set by the program we just invokes. This tells us what to invoke next: a cut scene, AVALOT9.AVX again, or COMMAND.COM. It can also tell us that we ourselves to exit. Then (other than with COMMAND.COM) we check the *operation* byte again, and so on.
 
