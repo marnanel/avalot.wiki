@@ -10,7 +10,7 @@ This will become clearer after reading about [[AVX]].
 * gyro.pas - Gyro holds common functions and objects which many other files will need to refer to, and which don't otherwise fit into any of the more specific files. If you want a function to be visible everywhere in AVALOT9, it should live in here. 
 * lucerna.pas - A general place to keep screen-handling functions. Mouse support is also here. Keyboard support was moved out to Basher because Lucerna got too large.
 * pingo.pas - Pingo contains full-screen routines used within the core of Avalot, such as the boss key and the routine to make the screen wobble after drinking alcohol. (The name is Latin for "I paint.") 
-* scrolls.pas - Scrolls contains both the routines to display scrolls on the screen, and the [[scrolldrivers]]. These are logically separate, but implemented in the same source file.
+* scrolls.pas - Scrolls contains *both* the routines to display scrolls on the screen, *and* the [[scrolldrivers]]. These are logically separate, but implemented in the same source file.
 * trip5.pas (and other trip*.pas) - [[Trippancy]], the sprite animation subsystem, which exists in several versions. Trip5 is the one that's used in the final product. All others are only of historical interest. 
 
 (Much more to come here)
