@@ -22,6 +22,6 @@ This will become clearer after reading about [[AVX]].
 ## Editors
 
 Instead of writing the resource files in a friendly format and then compiling them,
-we mostly took the approach of writing our own editors for [the resource file formats][Avid].
+we mostly took the approach of writing our own editors for [[the resource file formats|Avid]].
 
 (more here later)
