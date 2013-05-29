@@ -4,7 +4,7 @@ As with everything else to do with [[Avvy]], there are several in-jokes and odd 
 * [[Avalanche]]
 * [[Avid]] (AVD)
 * [[AVX]]
-* [[Bootstrap]]
+* Bootstrap - see [[AVX]]
 * Dixi - see [[Sez]]
 * DNA - see [[Edna]]
 * [[DSMI]]
