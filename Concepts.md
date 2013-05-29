@@ -1,0 +1,20 @@
+As with everything else to do with [[Avvy]], there are several in-jokes and odd references to be aware of. Here's a set of links to some useful concepts (and a few that may be less than useful).
+
+* [[Accidence]]
+* [[Avalanche]]
+* [[Avid]] (AVD)
+* [[AVX]]
+* [[Bootstrap]]
+* Dixi - see [[Sez]]
+* DNA - see [[Edna]]
+* [[DSMI]]
+* [[Edna]]
+* Enid - see [[Edna]]
+* Minstrel: [[Project Minstrel]]
+* Scrolls - see [[Scrolldriver]]
+* [[Scrolldriver]]
+* [[SEU]]
+* [[Sez]]
+* [[Skellern]]
+* [[Sundry]]
+* [[Trippancy]]
