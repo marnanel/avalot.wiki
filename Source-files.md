@@ -1,5 +1,7 @@
 The [[Avalot]] repository contains a great deal of source code, generally written in Turbo Pascal version 7. It falls into three groups: files in the core, other shipping code, and editors.
 
+See also: [[missing INCs]].
+
 ## Files in the core
 
 When I say "the core" here, I mean the main game, AVALOT9.
