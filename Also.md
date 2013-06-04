@@ -5,7 +5,7 @@ Also files contain:
 * Another local object, object 0, has no name but its description is shown when the user types "LOOK".
 * (Lino)
 * *Magics* are a mapping between the numbers 1 to 15 and [[some opcode|Magic opcodes]].
-* (Portals)
+* *Portals* are a mapping between the numbers 9 to 15 (note, not 1 to 15) and [[some opcode|Magic opcodes]].
 * *Flags*: Every room has 26 boolean flags, lettered A to Z. The only ones which are significant in Avalot are:
  * P: the room is considered to be outside
  * B: you can hear the bells ringing from this room, if the bells are ringing
