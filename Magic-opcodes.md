@@ -1,4 +1,4 @@
-This is a small set of opcodes which can trigger when you touch a magic line, or trigger a portal, in the [[Also]] subsystem. There was a plan to unify these with the opcodes of the [[scrolldrivers]], but this never happened.
+**Magic** is a small set of opcodes which can trigger when you touch a magic line, or trigger a portal, in the [[Also]] subsystem. There was a plan to unify these with the opcodes of the [[scrolldrivers]], but this never happened.
 
 Each opcode has an optional two-byte parameter.
 
