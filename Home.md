@@ -3,5 +3,5 @@
 Introduction here.
 
 * [[Concepts]]
-* [[Avid|File formats]]
+* [[File formats|Avid]]
 * [[Source files]]
