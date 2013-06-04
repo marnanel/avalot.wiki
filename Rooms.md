@@ -5,4 +5,4 @@ A room's data has three parts:
 * CHUNK*.AVD holds animations. See [[Chunks]].
 * ALSO*.AVD holds all other room data. See [[Also]].
 
-In each case, the number in the filename is the ID number of the room, as listed in [[Missing INCs|ROOMNUMS.INC]].
+In each case, the number in the filename is the ID number of the room, as listed in [[ROOMNUMS.INC|Missing INCs]].
