@@ -6,13 +6,17 @@ The scrolldrivers were inspired by, and partly named after, the similar system o
 
 ## Control characters
 
-**^B** displays the current contents of the buffer as a speech bubble, then clears the buffer. The colour and position of the bubble are determined from the register. If the register is zero, the bubble will be grey and centred; this also happens if there is some other error, such as attaching a bubble to a sprite which is not on the screen. If the register is between 1 and 9, the bubble will be attached to the sprite with that number, and the colours will be taken from the sprite's definition. If it is 10 or above, the position and colour will be taken from [[a ped|room data]].
+**^B** displays the current contents of the buffer as a speech bubble, then clears the buffer. The colour and position of the bubble are determined from the register. If the register is zero, the bubble will be grey and centred; this also happens if there is some other error, such as attaching a bubble to a sprite which is not on the screen. If the register is between 1 and 9, the bubble will be attached to the sprite with that number, and the colours will be taken from the sprite's definition. If it is 10 or above, the position (and colour?) will be taken from a [[ped|Peds]].
+
+**^C** causes text to be centred.
 
 **^D** - In general, a ^P is automatically appended to any string sent to the scrolldrivers, causing the text to appear onscreen immediately. However, ^P is not appended if the string ends with ^P, ^Q, ^B, or ^D. Of these, ^P, ^Q, and ^B show the buffer text immediately anyway. ^D, however, is otherwise a no-op. Thus ending the string with ^D allows text to lie in the buffer and be added to later.
 
 **^G** rings the system bell.
 
 **^I** inserts spaces until the next tab stop.
+
+**^L** causes text to be left-justified. That is, it undoes the effect of ^C.
 
 **^M** (when displayed) moves to the beginning of the next line.
 
