@@ -7,8 +7,8 @@ Also files contain:
 * *Magics* are a mapping between the numbers 1 to 15 and [[some opcode|Magic opcodes]].
 * (Portals)
 * *Flags*: Every room has 26 boolean flags, lettered A to Z. The only ones which are significant in Avalot are:
-** P: the room is considered to be outside
-** B: you can hear the bells ringing from this room, if the bells are ringing
-** S: you do *not* get a point for entering this room for the first time.
+ * P: the room is considered to be outside
+ * B: you can hear the bells ringing from this room, if the bells are ringing
+ * S: you do *not* get a point for entering this room for the first time.
 
 (I'm still at work on this page)
