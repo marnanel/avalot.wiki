@@ -10,4 +10,12 @@ These source files work with chunks:
 
 I'm surprised that I still remember that Celer is named after [a painter in the Cambridge Latin Course](http://caeciliustips.blogspot.co.uk/2012/07/pictor.html).
 
-(More later)
+As well as the image data, each chunk has several attributes:
+* x, y: original position on the screen. The chunk can be plotted anywhere, but this is the default position.
+* xl, yl (note letter l for length, not digit 1): width and height
+* size: size of the image data in bytes.
+* flavour: either EGA or BGI. EGA means it's a direct dump from the EGA screen memory; this has implications about valid widths and X positions being divisible by 8. BGI means it's an image captured by Turbo Pascal's built-in graphics routines (the Borland Graphics Interface).
+* natural: if true, there is no image data saved in the chunk file. Instead, the image is captured from the main screen immediately after it is loaded. If this is true, I believe the flavour is required to be BGI.
+* memorise: if true, the image is held in memory while the player is in the room. If false, the image is discarded as soon as it's been used, and must be reloaded next time.
+
+There was *supposed* to be a system which allowed chunks to refer to one another in order to build simple animations, but it was never completed. The animations within Avalot are all done in code. It would probably be sensible to bring this idea back in ports.
