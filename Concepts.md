@@ -16,5 +16,5 @@ As with everything else to do with [[Avvy]], there are several in-jokes and odd 
 * [[SEU]]
 * [[Sez]]
 * Skellern - see [[B Flight]]
-* [[Sundry]]
+* Sundry - see [[AVX]]
 * [[Trippancy]]
