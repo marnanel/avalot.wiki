@@ -15,6 +15,6 @@ As with everything else to do with [[Avvy]], there are several in-jokes and odd 
 * [[Scrolldrivers]]
 * [[SEU]]
 * [[Sez]]
-* [[Skellern]]
+* Skellern - see [[B Flight]]
 * [[Sundry]]
 * [[Trippancy]]
