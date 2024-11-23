@@ -46,7 +46,7 @@ Enum for `osbyte`:
 
 | field name | bytes | type | notes    |
 | --- | ---: | --- | --- |
-| `fn`           |   9 | str  | filename of `this` file, without the extension |
+| `fn`           |   9 | str  | filename of *this* file, without the extension |
 | `d`            |   1 | int  | day of month, 1-based |
 | `m`            |   1 | int  | month of year, 1-based |
 | `y`            |   2 | int  | year |
