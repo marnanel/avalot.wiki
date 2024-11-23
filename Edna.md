@@ -1,4 +1,4 @@
-Edna is the container file format for Avalot's [[saved games]]. It was designed to be forward and backward compatible, and to work seamlessly with future games. As it turned out, it was only used for Avalot.
+Edna is the container file format for Avalot's [[saved games]]. It was designed to be forward and backward compatible, and to work seamlessly with future games. As it turned out, it was only used for Avalot. The filename extension is `.ASG`, for "Avvy saved game".
 
 [[Avaricius]] had its own file format [`dna256`](dna256), based around an array of 256 two-byte words. [It was far too restrictive, so we developed something better](https://en.wikipedia.org/wiki/Second-system_effect). "Edna" stands for "extended DNA".
 
