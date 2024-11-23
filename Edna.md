@@ -9,12 +9,14 @@ Edna is the container file format for Avalot's [[saved games]]. It was designed 
  * All strings are encoded in [CP437](https://en.wikipedia.org/wiki/Code_page_437), the native DOS character set; the first 128 codepoints of this are identical to ASCII.
  * All numbers are little-endian, and unsigned unless otherwise mentioned.
 
-There are five blocks:
+According to [edna.pas](/avalot/edna.pas), there are five blocks:
  1. 177 bytes of cruft at the beginning; ignored so you can print something if someone `TYPE`s the file, since `^Z` caused the DOS command `TYPE` to stop reading. (This was common practice at the time.) However, bytes 11 to 14 inclusive may not be `"Avvy"`, because this is the magic number for [[dna256]].
  2. Edna header about the saving game; see below
  3. Edna header about the game state being saved; see below
  4. game-specific game state; see [[Saved games]]
  5. anything following this is ignored; in the original it has `Thomas was here` eighteen times, since I was 18 when I wrote that bit of the code. (Releases continued until I was 20, but the age count wasn't increased.)
+
+*However*, Avalot in fact saves further significant information after the game-specific block, including sprite positions. See the article on [[saved games]] for more details.
 
 ## Header about the game program that saved this file
 
