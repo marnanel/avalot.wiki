@@ -126,10 +126,10 @@ Edna's structure definitions ("`edhead`") are copy-and-pasted all over the place
 > 
 > For example:
 > 
-> Avaricius
-> c:\games\avvy\avvy.exe
-> Avalot
-> N:\PUBLIC\GAMES\AVALOT\AVALOT.EXE
+>     Avaricius
+>     c:\games\avvy\avvy.exe
+>     Avalot
+>     N:\PUBLIC\GAMES\AVALOT\AVALOT.EXE
 > 
 > If an .ASG file belongs to a game that isn't listed in this file, Edna will
 > ask you about it and then add the information. If you want to change it
