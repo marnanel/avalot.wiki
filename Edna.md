@@ -22,7 +22,7 @@ According to [edna.pas](/avalot/edna.pas), there are five blocks:
 
 | field name | bytes | type | notes    |
 | --- | ---: | --- | --- |
-| `signature `   |   9 |      | magic number: `54 54 b1 30 01 75 b1 99 b1` |
+| `signature `   |   9 |      | magic number: `54 54 b1 30 01 75 b1 99 b1`. See [[Numerical motifs]] |
 | `revision`     |   2 | enum | always 2 (since 1==[[dna256]] |
 | `game`         |  51 | str  | long display name of game, e.g. "Lord Avalot d'Argent" |
 | `shortname`    |  16 | str  | short display name of game, e.g. "Avalot" |
