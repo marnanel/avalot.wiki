@@ -2,7 +2,7 @@ Edna is the container file format for Avalot's [[saved games]]. It was designed 
 
 [[Avaricius]] had its own file format [`dna256`](dna256), based around an array of 256 two-byte words. [It was far too restrictive, so we developed something better](https://en.wikipedia.org/wiki/Second-system_effect). "Edna" stands for "extended DNA".
 
-## Structure
+# Structure
 
  * All strings are in Pascal format: that is, the first byte is the unsigned length, which is followed immediately by the string data; in Edna files, the remaining bytes are blanked to 0x54, or 177 decimal.
  * All strings are encoded in [CP437](https://en.wikipedia.org/wiki/Code_page_437), the native DOS character set; the first 128 codepoints of this are identical to ASCII.
@@ -15,12 +15,12 @@ There are five blocks:
  4. game-specific game state; see [[Saved games]]
  5. anything following this is ignored; in the original it has `Thomas was here` eighteen times, since I was 18 when I wrote that bit of the code. (Releases continued until I was 20, but the age count wasn't increased.)
 
-### Header about the game program that saved this file
+## Header about the game program that saved this file
 
 | field name | bytes | type | notes    |
 | --- | ---: | --- | --- |
 | `signature `   |   9 |      | magic number: `54 54 b1 30 01 75 b1 99 b1` |
-| `revision`     |   2 | enum | always 2 (since 1==[`dna256`](dna256)) |
+| `revision`     |   2 | enum | always 2 (since 1==[[dna256]] |
 | `game`         |  51 | str  | long display name of game, e.g. "Lord Avalot d'Argent" |
 | `shortname`    |  16 | str  | short display name of game, e.g. "Avalot" |
 | `number`       |   2 | enum | 2==Avalot |
@@ -39,7 +39,7 @@ Enum for `osbyte`:
   6. Atari ST
   7. Acorn Archimedes
 
-### Header about the game state that's being saved
+## Header about the game state that's being saved
 
 | field name | bytes | type | notes    |
 | --- | ---: | --- | --- |
@@ -56,7 +56,7 @@ Enum for `osbyte`:
 
 `len` bytes of game-specific data follow; see [[Saved games]]. Anything beyond that is ignored.
 
-## In the source
+# In the source
 
 Edna's structure definitions ("`edhead`") are copy-and-pasted all over the place. But see particularly:
 
@@ -65,7 +65,25 @@ Edna's structure definitions ("`edhead`") are copy-and-pasted all over the place
 
 ![image](https://github.com/user-attachments/assets/80a5783b-991f-461f-910d-c61df0d53ff6)
 
-## From the original docs
+# Real example
+
+```
+       0 1 2 3  4 5 6 7  8 9 a b  c d e f
+0000b0   54540a b1750130 0002b199 726f4c14    TT.0.u......Lor<
+0000c0 76412064 746f6c61 41276420 6e656772  >d Avalot d'Argen<
+0000d0 b1b1b174 b1b1b1b1 b1b1b1b1 b1b1b1b1  >t...............<
+0000e0 b1b1b1b1 b1b1b1b1 b1b1b1b1 06b1b1b1  >................<
+0000f0 6c617641 b1b1746f b1b1b1b1 02b1b1b1  >Avalot..........<
+000100 04008200 30332e31 56410ab1 544f4c41  >....1.30..AVALOT<
+000110 4558452e 0301b1b1 b1534f44 657404b1  >.EXE....DOS...te<
+000120 b1b17473 0b17b1b1 411607e8 74616b72  >st.........Arkat<
+000130 20732761 20646e61 72756f79 6f6f7220  >a's and your roo<
+000140 b1b1b16d b1b1b1b1 b1b1b1b1 b1b1b1b1  >m...............<
+000150 fab1b1b1 1e000101 2f321000 74282036  >..........2/6 (t<
+000160 27746168 30332073 b1b12964 0002      >hat's 30d)....
+```
+
+# From the original docs
 
 > DNA is a substance found in molecules of all living objects. It defines
 > who or what the object is (the size of its nose, the shape of its leaves,
