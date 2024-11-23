@@ -9,5 +9,6 @@ See also [[Avx]], which is another file extension for something else.
 * PLACE*.AVD, SCREEN*.AVD, CHUNK*.AVD, ALSO*.AVD: see [[Rooms]]
 * SPRITE*.AVD: see [[Sprites]]
 * AVALOT.SEZ and *.RAW: see [[Sez]]
+* *.ASG: saved games; see [[Edna]]
 
 (More to come later)
