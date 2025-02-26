@@ -11,24 +11,24 @@ In each case, the number in the filename is the ID number of the room. Each room
 | --- | ----------- | ---- | ---- |
 | 1 | `r__Yours` | Arkata's and your room | Start room |
 | 2 | `r__OutsideYours` | Outside your room. | |
-| 3 | `A corridor in your castle. | |
+| 3 | ? | A corridor in your castle. | |
 | 5 | `r__EntranceHall` | Your hall. | |
 | 7 | `r__MusicRoom` | The music room. | |
 | 9 | `r__ArgentPub` | Outside the pub in Argent. | |
-| 10 | `A country lane. | |
+| 10 | ? | A country lane. | |
 | 11 | `r__WiseWomans` | Outside the Wise Woman's cave. | |
 | 12 | `r__Spludwicks` | Spludwick's room. | |
 | 13 | `r__InsideAbbey` | Inside the Abbey. | |
-| 14 | `Outside the Abbey. | |
+| 14 | ? | Outside the Abbey. | |
 | 15 | `r__AvvysGarden` | In front of your castle. | |
 | 16 | `r__AylesOffice` | Ayles' office. | |
 | 19 | `r__ArgentPub` | Inside the pub in Argent. | |
 | 20 | `r__BrummieRoad` | A road in Birmingham. | |
-| 21 | ? |Outside Wolf's Crag. | |
-| 22 | ? |Entrance hall in du Lustie's | |
+| 21 | ? | Outside Wolf's Crag. | |
+| 22 | ? | Entrance hall in du Lustie's | |
 | 23 | `r__Lusties` | Baron du Lustie's room. | |
 | 25 | `r__WestHall` | The Great Hall. (West end.) | |
-| 26 | `East end of the Baron's hall. | |
+| 26 | ? | East end of the Baron's hall. | |
 | 27 | `r__Oubliette` | The oubliette. | |
 | 28 | `r__Geidas` | Geida's room. | |
 | 29 | `r__Catacombs` | In Baron du Lustie's maze. | |
